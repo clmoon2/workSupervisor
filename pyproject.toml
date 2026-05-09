@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0", "setuptools-scm"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "keylog"
+version = "0.1.0"
+description = "Adaptive typing habit analyzer inspired by keybr.com"
+requires-python = ">=3.10"
+dependencies = [
+    "pynput>=1.7.6",
+    "click>=8.1",
+    "rich>=13.0",
+    "textual>=0.40",
+]
+
+[project.scripts]
+keylog = "keylog.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

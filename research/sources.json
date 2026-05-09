@@ -1,0 +1,163 @@
+[
+  {
+    "url": "https://github.com/aradzie/keybr.com",
+    "title": "keybr.com GitHub Repository (Full Source Code)",
+    "type": "primary_source",
+    "relevance": 1.0,
+    "notes": "Complete source code of keybr.com. Read 16+ source files directly via GitHub API to understand the adaptive algorithm, keystroke processing, statistics, and word generation."
+  },
+  {
+    "url": "https://www.keybr.com/help",
+    "title": "Keybr.com Official Help Page",
+    "type": "primary_source",
+    "relevance": 0.95,
+    "notes": "Official documentation of how keybr works, referenced in search results."
+  },
+  {
+    "url": "https://cosmickeys.app/en/blog/keybr-review",
+    "title": "Keybr Review 2026 -- CosmicKeys",
+    "type": "review",
+    "relevance": 0.85,
+    "notes": "Detailed third-party review analyzing keybr's adaptive algorithm and features."
+  },
+  {
+    "url": "https://typingdonewell.com/blog/how-to-use-keybr-beginners-guide-with-photos/",
+    "title": "How to use Keybr? Beginner's Guide -- TypingDoneWell",
+    "type": "guide",
+    "relevance": 0.7,
+    "notes": "User-facing guide explaining keybr's key introduction and practice system."
+  },
+  {
+    "url": "https://monkey-types.com/does-monkeytype-provide-typing-statistics-and-analytics/",
+    "title": "Monkeytype Statistics and Analytics",
+    "type": "tool_analysis",
+    "relevance": 0.8,
+    "notes": "Detailed breakdown of Monkeytype's tracking capabilities."
+  },
+  {
+    "url": "https://monkeytype.com/",
+    "title": "Monkeytype Official Site",
+    "type": "tool",
+    "relevance": 0.75,
+    "notes": "Minimalistic typing test with customization and analytics."
+  },
+  {
+    "url": "https://blog.typeracer.com/2017/07/26/introducing-points-and-competitions/",
+    "title": "TypeRacer Points and Competitions",
+    "type": "tool_analysis",
+    "relevance": 0.75,
+    "notes": "Explains TypeRacer's scoring system and competitive metrics."
+  },
+  {
+    "url": "https://typeracerdata.com/",
+    "title": "TypeRacer Data -- Leaders by Text Bests",
+    "type": "tool",
+    "relevance": 0.7,
+    "notes": "Third-party TypeRacer analytics platform."
+  },
+  {
+    "url": "https://typingstats.com/stats/typeracer",
+    "title": "TypingStats -- TypeRacer Statistics",
+    "type": "tool",
+    "relevance": 0.65,
+    "notes": "Another third-party TypeRacer analytics site."
+  },
+  {
+    "url": "https://www.typingclub.com/",
+    "title": "TypingClub -- Free Touch Typing Course",
+    "type": "tool",
+    "relevance": 0.7,
+    "notes": "Structured typing curriculum with adaptive difficulty and per-key tracking."
+  },
+  {
+    "url": "https://ranelpadon.github.io/ngram-type/",
+    "title": "Ngram Type -- Touch Typing Trainer Using N-grams",
+    "type": "tool",
+    "relevance": 0.8,
+    "notes": "Typing trainer focused specifically on bigram and trigram practice."
+  },
+  {
+    "url": "https://github.com/ranelpadon/ngram-type",
+    "title": "Ngram Type GitHub Repository",
+    "type": "primary_source",
+    "relevance": 0.75,
+    "notes": "Source code for N-gram based typing trainer."
+  },
+  {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17924799/",
+    "title": "A deliberate practice account of typing proficiency in everyday typists (Keith & Ericsson, 2007)",
+    "type": "academic",
+    "relevance": 0.9,
+    "notes": "Foundational research on deliberate practice and typing skill acquisition."
+  },
+  {
+    "url": "https://link.springer.com/article/10.1186/s41235-022-00424-3",
+    "title": "Typing expertise in a large student population (2022)",
+    "type": "academic",
+    "relevance": 0.85,
+    "notes": "Large-scale study on factors affecting typing performance."
+  },
+  {
+    "url": "https://dl.acm.org/doi/abs/10.1016/j.ijhcs.2015.04.005",
+    "title": "Utilizing linguistically enhanced keystroke dynamics (2015)",
+    "type": "academic",
+    "relevance": 0.8,
+    "notes": "Research on keystroke timing patterns as biometric and cognitive indicators."
+  },
+  {
+    "url": "https://terra-docs.s3.us-east-2.amazonaws.com/IJHSR/Articles/volume6-issue3/IJHSR_2024_63_53.pdf",
+    "title": "Analysis and Predictions of Factors on Typing Efficiency (IJHSR, 2024)",
+    "type": "academic",
+    "relevance": 0.75,
+    "notes": "Research on factors impacting typing efficiency including text length, accuracy, word frequency."
+  },
+  {
+    "url": "https://dreymar.colemak.org/training.html",
+    "title": "DreymaR's Big Bag of Kbd Tricks -- Typing Training",
+    "type": "community",
+    "relevance": 0.85,
+    "notes": "Comprehensive community resource on typing training strategies, bigram analysis, and layout optimization."
+  },
+  {
+    "url": "https://forum.colemak.com/topic/2201-training-with-amphetype/",
+    "title": "Training with Amphetype! -- Colemak Forum",
+    "type": "community",
+    "relevance": 0.8,
+    "notes": "Discussion of Amphetype's bigram/trigram analysis capabilities for typing improvement."
+  },
+  {
+    "url": "https://forum.colemak.com/topic/2354-modelling-of-pinkyringerfinger-bigrams/",
+    "title": "Modelling of pinky/ring-finger bigrams -- Colemak Forum",
+    "type": "community",
+    "relevance": 0.75,
+    "notes": "Discussion of same-finger bigrams as typing bottlenecks."
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Keystroke_logging",
+    "title": "Keystroke Logging -- Wikipedia",
+    "type": "reference",
+    "relevance": 0.7,
+    "notes": "Overview of keystroke logging technologies and approaches."
+  },
+  {
+    "url": "https://www.typingtest.com/bigram-blitz/",
+    "title": "Bigram Blitz -- TypingTest.com",
+    "type": "tool",
+    "relevance": 0.65,
+    "notes": "Bigram-focused typing practice tool."
+  },
+  {
+    "url": "https://typetest.io/blog/posts/2026-01-29-typing-muscle-memory-train-your-fingers.html",
+    "title": "Typing Muscle Memory -- TypeTest.io",
+    "type": "community",
+    "relevance": 0.7,
+    "notes": "Guide on finger training and muscle memory for typing."
+  },
+  {
+    "url": "https://kennetchaz.github.io/symmetric-typing/layouts.html",
+    "title": "The Symmetric Typing Project -- Alternative Layouts",
+    "type": "community",
+    "relevance": 0.6,
+    "notes": "Layout optimization research focusing on hand alternation and same-finger bigrams."
+  }
+]

@@ -1,0 +1,28 @@
+# systemd user service for keylogger + focus watchdog
+# Install:
+#   mkdir -p ~/.config/systemd/user
+#   cp ~/keylogger/keylogger.service ~/.config/systemd/user/
+#   systemctl --user daemon-reload
+#   systemctl --user enable keylogger
+#   systemctl --user start keylogger
+#
+# Check status:
+#   systemctl --user status keylogger
+#
+# View logs:
+#   journalctl --user -u keylogger -f
+
+[Unit]
+Description=Keylogger capture + focus watchdog
+After=default.target
+
+[Service]
+Type=forking
+ExecStart=/bin/bash %h/keylogger/startup.sh
+ExecStop=/bin/bash -c 'cd %h/keylogger && python3 -m keylog.cli stop; python3 -m keylog.cli focus watch-stop'
+RemainAfterExit=yes
+Restart=on-failure
+RestartSec=30
+
+[Install]
+WantedBy=default.target

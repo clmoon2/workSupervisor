@@ -1,0 +1,44 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Personal keylogger data (DO NOT COMMIT)
+/data/*.db
+/data/*.db-journal
+/data/*.db-wal
+/data/*.db-shm
+/data/*.log
+/data/*.pid
+/data/daemon.json
+/data/watchdog.json
+/data/watchdog_status.json
+/data/metadata.json
+/data/focus_config.json
+/data/work_habits_report*.md
+/data/typing_analysis_report.md
+
+# Snapshots/dumps
+/tmp/
+*.dump
+*.snapshot
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+
+# Claude local settings
+.claude/
